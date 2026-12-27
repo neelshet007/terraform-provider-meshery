@@ -1,0 +1,5 @@
+terraform-provider-meshery
+terraform-provider-meshery.exe
+*.tfstate
+*.tfstate.*
+.terraform/
